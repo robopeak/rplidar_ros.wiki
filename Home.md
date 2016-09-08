@@ -13,8 +13,16 @@
 * > 2) Running catkin_make to build rplidarNode and rplidarNodeClient
 
 ## How to run rplidar ros package
-There're two ways to run rplidar ros package
 
+Check the authority of rplidar's serial-port :
+
+`ls -l /dev |grep ttyUSB`
+
+Add the authority of write: (such as /dev/ttyUSB0)
+
+`sudo chmod 666 /dev/ttyUSB0`
+ 
+There're two ways to run rplidar ros package
 ### I. Run rplidar node and view in the rviz
 
 `roslaunch rplidar_ros view_rplidar.launch`
