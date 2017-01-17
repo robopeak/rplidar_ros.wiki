@@ -42,7 +42,7 @@ You should see rplidar's scan result in the console
 >  install USB port remap:
 ./scripts/create_udev_rules.sh
 
-> chaeck the remap use command: 
+> chack the remap using following command: 
 `ls -l /dev | grep ttyUSB `
 ![usb_port_remap](http://img.blog.csdn.net/20160416163111816)
 
