@@ -54,8 +54,8 @@ RPLidar frame must be broadcasted according to picture shown in rplidar-frame.pn
 
 
 ***
-# How to install rplidar  to your robot
-> rplidar rotate with clockwise direction . The first range come from the front ( the tail with the line). 
+# How to install rplidar to your robot
+> rplidar rotates in clockwise direction. The first range comes from the front (the tail with the line). 
 
 > you can install rplidar A2 in your robot like this. 
 ![rplidar_a2_install_robot](https://github.com/robopeak/rplidar_ros/blob/master/rplidar_A2.png)
